@@ -1,7 +1,9 @@
 {
  "schema": "deinterlacer-control/1",
  "default": "paused",
- "codes": {},
+ "codes": {
+  "LDI-4FH3-3Y57": "active"
+ },
  "release": {
   "version": "2026.12.14-1536",
   "url": "https://raw.githubusercontent.com/SSibal29/lenticular-deinterlacer-release/download/LenticularDeinterlacer-2026.12.14-1536.zip",
@@ -11,7 +13,7 @@
   "sent": "2026-12-14 15:44",
   "size": 81602575
  },
- "updated": "2026-12-14 15:44",
+ "updated": "2026-12-14 15:48",
  "feedback": {
   "repo": "SSibal29/lenticular-deinterlacer-feedback",
   "key": "-bbBzFQbpMeasUR6GR0acRwgnAa-U1RApy4-ElXoqrZ4irpc--QRctpJVju9HqE7v0lsFb33nACN8nGZJ2Iin9cLxvH7yjyyGQYsUe2v4B-Mg2kztq3ofgLZFB3B"
