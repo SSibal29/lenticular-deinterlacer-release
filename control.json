@@ -2,8 +2,16 @@
  "schema": "deinterlacer-control/1",
  "default": "paused",
  "codes": {},
- "release": null,
- "updated": "2026-12-10 13:18",
+ "release": {
+  "version": "2026.12.14-1536",
+  "url": "https://raw.githubusercontent.com/SSibal29/lenticular-deinterlacer-release/download/LenticularDeinterlacer-2026.12.14-1536.zip",
+  "sha256": "8c90c8754890245a1be16fc141f1375eb294a97adc13b918d8562397c9010974",
+  "mode": "auto",
+  "targets": "all",
+  "sent": "2026-12-14 15:44",
+  "size": 81602575
+ },
+ "updated": "2026-12-14 15:44",
  "feedback": {
   "repo": "SSibal29/lenticular-deinterlacer-feedback",
   "key": "-bbBzFQbpMeasUR6GR0acRwgnAa-U1RApy4-ElXoqrZ4irpc--QRctpJVju9HqE7v0lsFb33nACN8nGZJ2Iin9cLxvH7yjyyGQYsUe2v4B-Mg2kztq3ofgLZFB3B"
